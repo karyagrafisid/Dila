@@ -1,0 +1,31 @@
+html, body {
+	font-family : "Poppins";
+	background : "grey";
+	margin : 0;
+	padding : 0;
+}
+
+h2 {
+	background : #333333;
+	padding : 200px;
+	border : 1px solid #000000;
+	border-radius : 0px;
+	text-align : center;
+	color : #ffffff;
+	font-size : 90px;
+	margin : 0;
+}
+
+.marquee-container {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  background-color: #f1f1f1;
+  padding: 10px 0;
+}
+
+.marquee-text {
+  display: inline-block;
+  /* Posisi awal teks berada di luar layar kanan */
+  transform: translateX(100%); 
+}
